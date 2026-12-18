@@ -2,7 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { parseThemePreference, resolveTheme } from './preference.ts';
-import { clayRenderingFor, surfaceStyle, type SurfaceLevel } from './surfaces.ts';
+import {
+  clayRenderingFor,
+  clayTierStyle,
+  parseShadowTier,
+  splitShadowLayers,
+  surfaceStyle,
+  type SurfaceLevel,
+} from './surfaces.ts';
 import { contrastRatio } from './contrast.ts';
 import { CONTRAST, DARK, LIGHT } from './tokens.ts';
 
@@ -56,4 +63,27 @@ test('theme preference: system follows Android, overrides win, bad values fall b
   assert.equal(parseThemePreference('dark'), 'dark');
   assert.equal(parseThemePreference('sepia'), 'system');
   assert.equal(parseThemePreference(undefined), 'system');
+});
+
+test('shadow layers split on top-level commas only', () => {
+  const layers = splitShadowLayers(LIGHT.shadows.clay);
+  assert.equal(layers.length, 4);
+  assert.equal(layers.filter((l) => l.startsWith('inset')).length, 2);
+  assert.ok(layers.every((l) => (l.match(/\(/g) ?? []).length === (l.match(/\)/g) ?? []).length));
+});
+
+test('clay tiers: full keeps every layer, light only outer ones, flat none', () => {
+  for (const theme of [LIGHT, DARK]) {
+    const full = clayTierStyle(theme, 'full');
+    const light = clayTierStyle(theme, 'light');
+    const flat = clayTierStyle(theme, 'flat');
+    assert.equal(full.boxShadow, theme.shadows.clay);
+    assert.ok(light.boxShadow !== undefined && !/inset/.test(light.boxShadow));
+    assert.equal(splitShadowLayers(light.boxShadow ?? '').length, 2);
+    assert.equal(flat.boxShadow, undefined);
+    assert.equal(flat.borderWidth, 1);
+    assert.equal(full.backgroundColor, flat.backgroundColor);
+  }
+  assert.equal(parseShadowTier('light'), 'light');
+  assert.equal(parseShadowTier('nonsense'), 'full');
 });

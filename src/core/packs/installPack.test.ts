@@ -41,18 +41,43 @@ const openReadOnly: OpenPack = (p) => {
   return db;
 };
 
+/** Like openReadOnly, and records every quick_check it is asked to run. */
+function spyingOpen(): OpenPack & { quickChecks: number } {
+  const open = ((p: string) => {
+    const db = openReadOnly(p);
+    return {
+      ...db,
+      get: <T>(sql: string, params?: readonly (string | number | null)[]) => {
+        if (/quick_check/i.test(sql)) open.quickChecks++;
+        return db.get<T>(sql, params);
+      },
+    };
+  }) as OpenPack & { quickChecks: number };
+  open.quickChecks = 0;
+  return open;
+}
+
 function destIn(name: string): string {
   return path.join(fs.mkdtempSync(path.join(dir, `${name}-`)), 'packs', `${spec?.id}.db`);
 }
 
-test('first launch copies, verifies and installs the bundled pack', async () => {
+test('first launch copies, verifies by checksum and installs the bundled pack', async () => {
   const dest = destIn('fresh');
   const files = nodeFiles(bundled);
-  const result = await ensurePackInstalled(entry, dest, files, openReadOnly, 'development');
-  assert.deepEqual(result, { status: 'installed', id: entry.id });
+  const open = spyingOpen();
+  const result = await ensurePackInstalled(entry, dest, files, open, 'development');
+  assert.equal(result.status, 'installed');
+  assert.ok(result.status === 'installed' && !result.repaired);
   assert.ok(fs.existsSync(dest));
   assert.equal(fs.existsSync(`${dest}.partial`), false);
   assert.equal(files.copies, 1);
+  // Blueprint Section 10: first launch verifies by checksum; quick_check is for repairs.
+  assert.equal(open.quickChecks, 0);
+  const { timings } = result;
+  for (const key of ['copyMs', 'sha256Ms', 'verifyMs', 'totalMs'] as const) {
+    assert.equal(typeof timings[key], 'number', key);
+  }
+  assert.equal(timings.lightCheckMs, undefined);
 });
 
 test('a later launch finds the pack and does not copy again', async () => {
@@ -87,25 +112,30 @@ test('a bundled pack with one changed byte is refused and never put in place', a
   assert.equal(fs.existsSync(`${dest}.partial`), false);
 });
 
-test('a damaged installed pack is replaced from the bundle', async () => {
+test('a damaged installed pack is replaced from the bundle, with a full check', async () => {
   const dest = destIn('damaged');
   const files = nodeFiles(bundled);
   await ensurePackInstalled(entry, dest, files, openReadOnly, 'development');
   fs.writeFileSync(dest, 'not a database');
-  const result = await ensurePackInstalled(entry, dest, files, openReadOnly, 'development');
+  const open = spyingOpen();
+  const result = await ensurePackInstalled(entry, dest, files, open, 'development');
   assert.equal(result.status, 'installed');
+  assert.ok(result.status === 'installed' && result.repaired);
   assert.equal(files.copies, 2);
+  assert.equal(open.quickChecks, 1);
+  assert.equal(typeof result.timings.lightCheckMs, 'number');
 });
 
 test('a production build refuses the fixture pack before copying anything', async () => {
   const dest = destIn('production');
   const files = nodeFiles(bundled);
   const result = await ensurePackInstalled(entry, dest, files, openReadOnly, 'production');
-  assert.deepEqual(result, {
-    status: 'failed',
-    id: entry.id,
-    errors: ['production builds refuse test-fixture packs'],
-  });
+  assert.equal(result.status, 'failed');
+  assert.ok(
+    result.status === 'failed' &&
+      result.errors.length === 1 &&
+      result.errors[0] === 'production builds refuse test-fixture packs',
+  );
   assert.equal(files.copies, 0);
 });
 

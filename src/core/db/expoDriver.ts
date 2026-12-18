@@ -16,3 +16,12 @@ export function openExpoDriver(name: string, directory?: string): SqlDriver {
     close: () => db.closeSync(),
   };
 }
+
+/** Deletes a closed database file in the app's SQLite folder; does nothing if it is absent. */
+export function deleteExpoDatabase(name: string): void {
+  try {
+    SQLite.deleteDatabaseSync(name);
+  } catch (error) {
+    if (!/not found|does not exist|no such file/i.test(String(error))) throw error;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "jambo-clay-check",
+  "version": 1,
+  "date": "2026-12-18",
+  "slot": "2",
+  "evidence": "physical phone",
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S928N",
+    "android": "17",
+    "apiLevel": 37,
+    "abis": ["arm64-v8a"],
+    "ramGb": 10.8,
+    "screen": "1080x2340"
+  },
+  "clay": {
+    "full": {
+      "totalFrames": 1493,
+      "jankyFrames": 16,
+      "jankyPercent": 1.07,
+      "p50Ms": 19,
+      "p90Ms": 22,
+      "p95Ms": 24,
+      "p99Ms": 29
+    },
+    "light": {
+      "totalFrames": 1474,
+      "jankyFrames": 9,
+      "jankyPercent": 0.61,
+      "p50Ms": 8,
+      "p90Ms": 11,
+      "p95Ms": 11,
+      "p99Ms": 15
+    },
+    "flat": {
+      "totalFrames": 1490,
+      "jankyFrames": 3,
+      "jankyPercent": 0.2,
+      "p50Ms": 6,
+      "p90Ms": 8,
+      "p95Ms": 9,
+      "p99Ms": 13
+    }
+  }
+}

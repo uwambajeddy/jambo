@@ -17,13 +17,30 @@ export interface PackFileSystem {
 /** Opens a pack file read-only (`query_only`), or throws. */
 export type OpenPack = (path: string) => SqlDriver;
 
+/** Milliseconds per step, for the start-up markers and the M1 phone runs (NFR-004). */
+export interface PackInstallTimings {
+  /** Opening an installed pack and reading its metadata (every launch). */
+  lightCheckMs?: number;
+  copyMs?: number;
+  sha256Ms?: number;
+  /** Metadata and licence checks, plus quick_check when repairing. */
+  verifyMs?: number;
+  totalMs: number;
+}
+
 export type PackInstallResult =
-  | { status: 'installed' | 'already-installed'; id: string }
-  | { status: 'failed'; id: string; errors: string[] };
+  | { status: 'installed'; id: string; repaired: boolean; timings: PackInstallTimings }
+  | { status: 'already-installed'; id: string; timings: PackInstallTimings }
+  | { status: 'failed'; id: string; errors: string[]; timings: PackInstallTimings };
+
+export interface InstallOptions {
+  /** Millisecond clock for the timings; defaults to performance.now. */
+  now?: () => number;
+}
 
 /**
  * Checks an open pack against its manifest entry: integrity, format and licence policy.
- * `full` adds quick_check, which reads every page; run it after a copy, not on every launch.
+ * `full` adds quick_check, which reads every page; the installer runs it only when repairing.
  */
 export function verifyOpenPack(
   db: SqlDriver,
@@ -70,8 +87,12 @@ function check(
 
 /**
  * Makes sure the bundled pack is installed and sound (blueprint Section 4, PACK-001).
- * A new copy goes to `<dest>.partial`, is hashed and checked in full, and only then moved into
- * place, so a half-written or tampered file is never opened as a pack.
+ * A new copy goes to `<dest>.partial`, is hashed and checked, and only then moved into place,
+ * so a half-written or tampered file is never opened as a pack.
+ *
+ * First launch verifies by checksum: a matching SHA-256 means the bytes are the ones the
+ * pipeline verified. quick_check, which reads every page and cost five times the checksum on
+ * the desktop (Section 10), runs only when repairing a pack that failed its launch check.
  */
 export async function ensurePackInstalled(
   entry: PackManifestEntry,
@@ -79,31 +100,47 @@ export async function ensurePackInstalled(
   fs: PackFileSystem,
   open: OpenPack,
   profile: Profile,
+  options: InstallOptions = {},
 ): Promise<PackInstallResult> {
-  const policy = licencePolicyError(profile, entry.licence);
-  if (policy) return { status: 'failed', id: entry.id, errors: [policy] };
+  const now = options.now ?? (() => performance.now());
+  const start = now();
+  const timings: Omit<PackInstallTimings, 'totalMs'> = {};
+  const done = (): PackInstallTimings => ({ ...timings, totalMs: now() - start });
+  const timed = async <T>(key: keyof typeof timings, fn: () => T | Promise<T>): Promise<T> => {
+    const t0 = now();
+    const value = await fn();
+    timings[key] = now() - t0;
+    return value;
+  };
 
+  const policy = licencePolicyError(profile, entry.licence);
+  if (policy) return { status: 'failed', id: entry.id, errors: [policy], timings: done() };
+
+  let repairing = false;
   if (fs.exists(dest)) {
-    const errors = check(open, dest, entry, profile, false);
-    if (errors.length === 0) return { status: 'already-installed', id: entry.id };
+    const errors = await timed('lightCheckMs', () => check(open, dest, entry, profile, false));
+    if (errors.length === 0) return { status: 'already-installed', id: entry.id, timings: done() };
     fs.remove(dest);
+    repairing = true;
   }
 
   const partial = `${dest}.partial`;
   if (fs.exists(partial)) fs.remove(partial);
-  await fs.copyBundled(entry, partial);
+  await timed('copyMs', () => fs.copyBundled(entry, partial));
 
   const errors: string[] = [];
-  const digest = await fs.sha256(partial);
+  const digest = await timed('sha256Ms', () => fs.sha256(partial));
   if (digest !== entry.sha256) {
     errors.push('SHA-256 does not match the manifest');
   } else {
-    errors.push(...check(open, partial, entry, profile, true));
+    errors.push(
+      ...(await timed('verifyMs', () => check(open, partial, entry, profile, repairing))),
+    );
   }
   if (errors.length > 0) {
     fs.remove(partial);
-    return { status: 'failed', id: entry.id, errors };
+    return { status: 'failed', id: entry.id, errors, timings: done() };
   }
   fs.move(partial, dest);
-  return { status: 'installed', id: entry.id };
+  return { status: 'installed', id: entry.id, repaired: repairing, timings: done() };
 }

@@ -55,6 +55,9 @@ function findMergedManifest(): string | undefined {
 if (!process.argv.includes('--no-build')) {
   // Preview profile: production stays blocked until DEC-02 confirms the application ID.
   const env = { JAMBO_PROFILE: 'preview', CI: '1', EXPO_NO_TELEMETRY: '1' };
+  // Gradle bundles the JavaScript on the way to the release manifest, and the bundle imports
+  // build/packs/manifest.json, so the fixture packs must exist first (a clean clone has none).
+  run('npm', ['run', 'packs:build'], root);
   run('npx', ['expo', 'prebuild', '--platform', 'android', '--clean', '--no-install'], root, env);
   const gradlew = path.join(android, windows ? 'gradlew.bat' : 'gradlew');
   run(
