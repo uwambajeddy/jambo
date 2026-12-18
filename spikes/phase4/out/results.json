@@ -1,0 +1,1278 @@
+{
+  "env": {
+    "node": "v24.19.0",
+    "sqlite": "3.53.3",
+    "cpu": "Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz",
+    "cores": 16,
+    "memGB": 31.7,
+    "platform": "Windows_NT 10.0.26100",
+    "note": "Desktop measurements. They show relative cost and correctness, not phone timings."
+  },
+  "canon": {
+    "books": 66,
+    "chapters": 1189,
+    "otVerses": 23145,
+    "ntVerses": 7957,
+    "verses": 31102,
+    "psa119": 176
+  },
+  "packs": {
+    "TSTA": {
+      "verses": 31087,
+      "omissions": 16,
+      "textMB": 4.52,
+      "fileMB": 13.04,
+      "deflateMB": 5.88,
+      "buildMs": 3426,
+      "sha256": "e8399946ec8417498020daed24c7a14376572cd0d10ad966e399c0d3fb777b11",
+      "file": "tsta.db"
+    },
+    "TSTB": {
+      "verses": 31101,
+      "omissions": 0,
+      "textMB": 4.53,
+      "fileMB": 12.94,
+      "deflateMB": 5.8,
+      "buildMs": 2948,
+      "sha256": "9c27ce234953c18b9b890967db3912b630c69637d6fca7997249305758443369",
+      "file": "tstb.db",
+      "breakdown": [
+        {
+          "part": "search index",
+          "MB": 5.82
+        },
+        {
+          "part": "verses",
+          "MB": 5.2
+        },
+        {
+          "part": "chapters",
+          "MB": 1.88
+        },
+        {
+          "part": "other",
+          "MB": 0.01
+        },
+        {
+          "part": "verse_map",
+          "MB": 0
+        },
+        {
+          "part": "sqlite_schema",
+          "MB": 0
+        },
+        {
+          "part": "pack_meta",
+          "MB": 0
+        },
+        {
+          "part": "omissions",
+          "MB": 0
+        },
+        {
+          "part": "books",
+          "MB": 0
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Layout offsets + FTS detail=full + prefix 2,3 (baseline)",
+      "fileMB": 12.93,
+      "deflateMB": 5.8,
+      "buildMs": 2894,
+      "file": "var0.db"
+    },
+    {
+      "name": "Layout inline text + FTS full + prefix",
+      "fileMB": 18.49,
+      "deflateMB": 7.72,
+      "buildMs": 3354,
+      "file": "var1.db"
+    },
+    {
+      "name": "Layout offsets + FTS full, no prefix index",
+      "fileMB": 9.61,
+      "deflateMB": 4,
+      "buildMs": 1900,
+      "file": "var2.db"
+    },
+    {
+      "name": "Layout offsets + FTS detail=column + prefix",
+      "fileMB": 12.52,
+      "deflateMB": 4.28,
+      "buildMs": 3661,
+      "file": "var3.db"
+    },
+    {
+      "name": "Layout offsets + FTS detail=column, no prefix",
+      "fileMB": 9.5,
+      "deflateMB": 3.48,
+      "buildMs": 2143,
+      "file": "var4.db"
+    },
+    {
+      "name": "Layout offsets, no search index",
+      "fileMB": 7.11,
+      "deflateMB": 2.45,
+      "buildMs": 1139,
+      "file": "var5.db"
+    }
+  ],
+  "queries": {
+    "chapterLoad": [
+      {
+        "chapter": "PSA 119",
+        "verses": 176,
+        "blocks": 345,
+        "verseItems": 201,
+        "chars": 20265,
+        "loadAndModelMs": {
+          "n": 200,
+          "median": 1.589,
+          "p95": 2.563,
+          "max": 5.276
+        },
+        "loadModelAndVerseItemsMs": {
+          "n": 200,
+          "median": 2.153,
+          "p95": 9.142,
+          "max": 27.422
+        }
+      },
+      {
+        "chapter": "GEN 1",
+        "verses": 31,
+        "blocks": 10,
+        "verseItems": 35,
+        "chars": 4641,
+        "loadAndModelMs": {
+          "n": 200,
+          "median": 0.825,
+          "p95": 1.107,
+          "max": 2.785
+        },
+        "loadModelAndVerseItemsMs": {
+          "n": 200,
+          "median": 0.687,
+          "p95": 1.046,
+          "max": 1.748
+        }
+      },
+      {
+        "chapter": "EST 8",
+        "verses": 17,
+        "blocks": 6,
+        "verseItems": 21,
+        "chars": 2974,
+        "loadAndModelMs": {
+          "n": 200,
+          "median": 0.747,
+          "p95": 0.96,
+          "max": 2.296
+        },
+        "loadModelAndVerseItemsMs": {
+          "n": 200,
+          "median": 0.698,
+          "p95": 0.898,
+          "max": 1.478
+        }
+      },
+      {
+        "chapter": "ISA 40",
+        "verses": 31,
+        "blocks": 68,
+        "verseItems": 37,
+        "chars": 4899,
+        "loadAndModelMs": {
+          "n": 200,
+          "median": 0.925,
+          "p95": 1.453,
+          "max": 1.99
+        },
+        "loadModelAndVerseItemsMs": {
+          "n": 200,
+          "median": 1.411,
+          "p95": 7.766,
+          "max": 36.774
+        }
+      },
+      {
+        "chapter": "PSA 117",
+        "verses": 2,
+        "blocks": 5,
+        "verseItems": 5,
+        "chars": 289,
+        "loadAndModelMs": {
+          "n": 200,
+          "median": 0.712,
+          "p95": 1.002,
+          "max": 2.455
+        },
+        "loadModelAndVerseItemsMs": {
+          "n": 200,
+          "median": 0.702,
+          "p95": 0.993,
+          "max": 2.038
+        }
+      }
+    ],
+    "chapterLoadInlinePsa119": {
+      "n": 200,
+      "median": 2.534,
+      "p95": 4.108,
+      "max": 22.367
+    },
+    "openPackMs": {
+      "n": 30,
+      "median": 7.506,
+      "p95": 29.582,
+      "max": 61.871
+    },
+    "search": [
+      {
+        "label": "most common word",
+        "input": "giol",
+        "match": "\"giol\"*",
+        "total": 28102,
+        "ot": 20840,
+        "nt": 7262,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 5.15,
+          "p95": 12.136,
+          "max": 17.961
+        },
+        "countMs": {
+          "n": 30,
+          "median": 10.186,
+          "p95": 12.932,
+          "max": 14.135
+        }
+      },
+      {
+        "label": "rank-20 word",
+        "input": "groum",
+        "match": "\"groum\"*",
+        "total": 2571,
+        "ot": 1909,
+        "nt": 662,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.767,
+          "p95": 1.497,
+          "max": 5.826
+        },
+        "countMs": {
+          "n": 30,
+          "median": 1.165,
+          "p95": 1.497,
+          "max": 1.498
+        }
+      },
+      {
+        "label": "rank-500 word",
+        "input": "nambrou",
+        "match": "\"nambrou\"*",
+        "total": 111,
+        "ot": 81,
+        "nt": 30,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.513,
+          "p95": 0.659,
+          "max": 1.029
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.299,
+          "p95": 0.584,
+          "max": 0.765
+        }
+      },
+      {
+        "label": "rare word (rank 8000)",
+        "input": "lubruthsi",
+        "match": "\"lubruthsi\"*",
+        "total": 6,
+        "ot": 5,
+        "nt": 1,
+        "firstPage": 6,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.324,
+          "p95": 0.424,
+          "max": 0.526
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.311,
+          "p95": 0.398,
+          "max": 0.466
+        }
+      },
+      {
+        "label": "prefix \"forgiv\"",
+        "input": "forgiv",
+        "match": "\"forgiv\"*",
+        "total": 298,
+        "ot": 224,
+        "nt": 74,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.443,
+          "p95": 0.674,
+          "max": 0.876
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.361,
+          "p95": 0.5,
+          "max": 0.51
+        }
+      },
+      {
+        "label": "2-letter prefix \"fo\"",
+        "input": "fo",
+        "match": "\"fo\"*",
+        "total": 5561,
+        "ot": 4073,
+        "nt": 1488,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.478,
+          "p95": 0.679,
+          "max": 0.935
+        },
+        "countMs": {
+          "n": 30,
+          "median": 1.606,
+          "p95": 1.759,
+          "max": 1.789
+        }
+      },
+      {
+        "label": "two words",
+        "input": "ste forous",
+        "match": "\"ste\" AND \"forous\"*",
+        "total": 30,
+        "ot": 22,
+        "nt": 8,
+        "firstPage": 30,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.529,
+          "p95": 0.857,
+          "max": 1.308
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.533,
+          "p95": 0.732,
+          "max": 1.197
+        }
+      },
+      {
+        "label": "three words, last partial",
+        "input": "cha wageth gus",
+        "match": "\"cha\" AND \"wageth\" AND \"gus\"*",
+        "total": 4,
+        "ot": 4,
+        "nt": 0,
+        "firstPage": 4,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.42,
+          "p95": 0.705,
+          "max": 0.777
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.448,
+          "p95": 0.664,
+          "max": 0.771
+        }
+      },
+      {
+        "label": "accent-free \"lumiere\"",
+        "input": "lumiere",
+        "match": "\"lumiere\"*",
+        "total": 23,
+        "ot": 15,
+        "nt": 8,
+        "firstPage": 23,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.388,
+          "p95": 0.499,
+          "max": 0.616
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.261,
+          "p95": 0.638,
+          "max": 0.645
+        }
+      },
+      {
+        "label": "accented \"Lumière\"",
+        "input": "Lumière",
+        "match": "\"lumière\"*",
+        "total": 23,
+        "ot": 15,
+        "nt": 8,
+        "firstPage": 23,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.321,
+          "p95": 0.474,
+          "max": 0.684
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.257,
+          "p95": 0.555,
+          "max": 0.572
+        }
+      },
+      {
+        "label": "punctuation \"forgive,\"",
+        "input": "forgive,",
+        "match": "\"forgive\"*",
+        "total": 298,
+        "ot": 224,
+        "nt": 74,
+        "firstPage": 50,
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.381,
+          "p95": 0.587,
+          "max": 0.712
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.275,
+          "p95": 0.392,
+          "max": 0.403
+        }
+      }
+    ],
+    "deepPage21Ms": {
+      "n": 60,
+      "median": 4.503,
+      "p95": 10.576,
+      "max": 15.365
+    },
+    "allTranslations": [
+      {
+        "label": "most common word",
+        "firstPageMs": {
+          "n": 60,
+          "median": 4.092,
+          "p95": 6.396,
+          "max": 35.658
+        },
+        "countMs": {
+          "n": 30,
+          "median": 7.835,
+          "p95": 8.872,
+          "max": 9.275
+        }
+      },
+      {
+        "label": "prefix \"forgiv\"",
+        "firstPageMs": {
+          "n": 60,
+          "median": 1.189,
+          "p95": 1.875,
+          "max": 3.046
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.617,
+          "p95": 0.874,
+          "max": 1.429
+        }
+      },
+      {
+        "label": "two words",
+        "firstPageMs": {
+          "n": 60,
+          "median": 0.883,
+          "p95": 1.487,
+          "max": 2.128
+        },
+        "countMs": {
+          "n": 30,
+          "median": 0.736,
+          "p95": 2.143,
+          "max": 2.589
+        }
+      }
+    ],
+    "variantSearch": [
+      {
+        "variant": "Layout offsets + FTS detail=full + prefix 2,3 (baseline)",
+        "2-letter prefix \"fo\"": {
+          "firstPageMs": 0.323,
+          "countMs": 0.959
+        },
+        "prefix \"forgiv\"": {
+          "firstPageMs": 0.366,
+          "countMs": 0.284
+        },
+        "most common word": {
+          "firstPageMs": 4.335,
+          "countMs": 10.328
+        },
+        "highlightOk": true
+      },
+      {
+        "variant": "Layout offsets + FTS full, no prefix index",
+        "2-letter prefix \"fo\"": {
+          "firstPageMs": 1.665,
+          "countMs": 2.33
+        },
+        "prefix \"forgiv\"": {
+          "firstPageMs": 0.426,
+          "countMs": 0.255
+        },
+        "most common word": {
+          "firstPageMs": 4.148,
+          "countMs": 9.03
+        },
+        "highlightOk": true
+      },
+      {
+        "variant": "Layout offsets + FTS detail=column + prefix",
+        "2-letter prefix \"fo\"": {
+          "firstPageMs": 0.458,
+          "countMs": 1.535
+        },
+        "prefix \"forgiv\"": {
+          "firstPageMs": 0.52,
+          "countMs": 0.393
+        },
+        "most common word": {
+          "firstPageMs": 3.168,
+          "countMs": 9.576
+        },
+        "highlightOk": true
+      },
+      {
+        "variant": "Layout offsets + FTS detail=column, no prefix",
+        "2-letter prefix \"fo\"": {
+          "firstPageMs": 1.725,
+          "countMs": 2.901
+        },
+        "prefix \"forgiv\"": {
+          "firstPageMs": 0.505,
+          "countMs": 0.384
+        },
+        "most common word": {
+          "firstPageMs": 3.24,
+          "countMs": 7.205
+        },
+        "highlightOk": true
+      }
+    ],
+    "emphasisCheck": {
+      "resultsChecked": 386,
+      "mismatches": 0
+    },
+    "referenceLookupMs": {
+      "n": 200,
+      "median": 7.526,
+      "p95": 16.214,
+      "max": 40.508,
+      "note": "time for all 12 inputs together"
+    }
+  },
+  "firstLaunch": {
+    "perPackCopyMs": {
+      "n": 10,
+      "median": 13.269,
+      "p95": 18.252,
+      "max": 18.252
+    },
+    "perPackSha256Ms": {
+      "n": 10,
+      "median": 80.015,
+      "p95": 151.23,
+      "max": 151.23
+    },
+    "perPackQuickCheckMs": {
+      "n": 10,
+      "median": 420.049,
+      "p95": 564.116,
+      "max": 564.116
+    }
+  },
+  "userDb": {
+    "migrations": {
+      "pragmas": {
+        "journal": "wal",
+        "fk": 1,
+        "version": 1
+      },
+      "v1to2": {
+        "version": 2,
+        "rows": 50,
+        "backupExists": true,
+        "integrity": "ok",
+        "backupFile": "user.db.v1.bak"
+      },
+      "failingMigration": {
+        "failedAt": 3,
+        "version": 2,
+        "planTableExists": false,
+        "rows": 50
+      },
+      "foreignKeyRejected": true
+    },
+    "killDuringMigration": {
+      "runs": 20,
+      "killedMidTransaction": 20,
+      "intactAfterRestart": 20
+    },
+    "forceStop": {
+      "runs": 100,
+      "savesAcknowledged": 15493,
+      "savesLost": 0,
+      "integrityFailures": 0,
+      "synchronous": "NORMAL",
+      "journal": "WAL"
+    },
+    "packUpdateKill": {
+      "runs": 30,
+      "validPackAfterRecovery": 30,
+      "outcomes": {
+        "start->finished-swap": 8,
+        "start->reinstalled": 14,
+        "copied->finished-swap": 8
+      }
+    },
+    "contentSeparation": {
+      "userDbUnchangedByPackSwap": true
+    },
+    "erase": [
+      {
+        "variant": "Plain DELETE",
+        "runs": 5,
+        "runsWithDeletedTextStillInFile": 5
+      },
+      {
+        "variant": "secure_delete switched on only at deletion",
+        "runs": 5,
+        "runsWithDeletedTextStillInFile": 5
+      },
+      {
+        "variant": "secure_delete on from open",
+        "runs": 5,
+        "runsWithDeletedTextStillInFile": 0
+      },
+      {
+        "variant": "secure_delete on from open + VACUUM",
+        "runs": 5,
+        "runsWithDeletedTextStillInFile": 0
+      },
+      {
+        "variant": "Delete reading history only, secure_delete on from open",
+        "runs": 5,
+        "runsWithDeletedTextStillInFile": 0
+      }
+    ],
+    "eraseCost": {
+      "history": "5 years of sessions (1,825), 2,000 saved items, 6,000 change-log rows",
+      "fileMB": 2.01,
+      "deleteMs": 103,
+      "deleteAndVacuumMs": 103
+    }
+  },
+  "mapping": {
+    "cases": [
+      {
+        "label": "TSTB MAT 17:20 (one-to-one)",
+        "reliable": true,
+        "reason": null,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "label": "TSTB MAT 17:21 (omitted in TSTA)",
+        "reliable": false,
+        "reason": "omitted-in-target",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTB MAT 17:20-22 (partly maps)",
+        "reliable": false,
+        "reason": "omitted-in-target",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTA NEH 7:68 (bridge in TSTB)",
+        "reliable": false,
+        "reason": "merged-in-target",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTB NEH 7:67-68 bridge",
+        "reliable": false,
+        "reason": "merged-in-source",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTA 3JN 1:15 (split verse)",
+        "reliable": false,
+        "reason": "split-in-source",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTB 3JN 1:14 (split in TSTA)",
+        "reliable": false,
+        "reason": "split-in-target",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "label": "TSTA PSA 23:1-6 (one-to-one range)",
+        "reliable": true,
+        "reason": null,
+        "expected": true,
+        "pass": true
+      }
+    ],
+    "sweepTSTBtoTSTA": {
+      "mapped": 31083,
+      "notMapped": 18,
+      "reasons": {
+        "merged-in-source": 1,
+        "omitted-in-target": 16,
+        "split-in-target": 1
+      }
+    }
+  },
+  "parser": {},
+  "images": [
+    {
+      "file": "1. Open Book with Plant and Lantern.png",
+      "bytes": 1222432,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "2a. Open Book with Turning Page.png",
+      "bytes": 1097691,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGB"
+    },
+    {
+      "file": "2b. Pastel Highlighter and Cross Bookmark.png",
+      "bytes": 1055928,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "3. Pastel Hourglass on Lavender Book.png",
+      "bytes": 1310641,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGB"
+    },
+    {
+      "file": "4. Glowing Book on a Winding Path.png",
+      "bytes": 1171392,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "5. Cozy Tea, Book, and Completion Badge.png",
+      "bytes": 963886,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "6. Pastel Open Book with Ribbon Bookmark.png",
+      "bytes": 1073621,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "7. Cozy Lamp and Search Notes.png",
+      "bytes": 1287195,
+      "width": 1341,
+      "height": 1173,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    },
+    {
+      "file": "8. Sage Green Book with Lavender Bow.png",
+      "bytes": 1259211,
+      "width": 1314,
+      "height": 1197,
+      "bitDepth": 8,
+      "colorType": "RGBA"
+    }
+  ],
+  "contrast": [
+    {
+      "theme": "light",
+      "what": "Body text on page",
+      "ratio": 14.83,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Secondary text on page",
+      "ratio": 7.19,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse numbers on page",
+      "ratio": 7.22,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Accent (selection underline) on page",
+      "ratio": 6.29,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Field outline on page",
+      "ratio": 3.92,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Error text on page",
+      "ratio": 6.67,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Success text on page",
+      "ratio": 6,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on desk",
+      "ratio": 13.03,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Secondary text on desk",
+      "ratio": 6.32,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse numbers on desk",
+      "ratio": 6.35,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Accent (selection underline) on desk",
+      "ratio": 5.53,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Field outline on desk",
+      "ratio": 3.44,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Error text on desk",
+      "ratio": 5.86,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Success text on desk",
+      "ratio": 5.27,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on lavender highlight",
+      "ratio": 10.41,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse number on lavender highlight",
+      "ratio": 5.07,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Selection underline on lavender highlight",
+      "ratio": 4.42,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on sage highlight",
+      "ratio": 11.5,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse number on sage highlight",
+      "ratio": 5.6,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Selection underline on sage highlight",
+      "ratio": 4.88,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on rose highlight",
+      "ratio": 10.83,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse number on rose highlight",
+      "ratio": 5.27,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Selection underline on rose highlight",
+      "ratio": 4.59,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on sky highlight",
+      "ratio": 11.25,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse number on sky highlight",
+      "ratio": 5.48,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Selection underline on sky highlight",
+      "ratio": 4.77,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Body text on honey highlight",
+      "ratio": 11.76,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Verse number on honey highlight",
+      "ratio": 5.73,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Selection underline on honey highlight",
+      "ratio": 4.99,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Primary button text (top of gradient)",
+      "ratio": 4.83,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "what": "Primary button text (bottom of gradient)",
+      "ratio": 7.18,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on page",
+      "ratio": 13.39,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Secondary text on page",
+      "ratio": 7.55,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse numbers on page",
+      "ratio": 8.12,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Accent (selection underline) on page",
+      "ratio": 7.4,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Field outline on page",
+      "ratio": 4.38,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Error text on page",
+      "ratio": 8.44,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Success text on page",
+      "ratio": 10.28,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on desk",
+      "ratio": 14.77,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Secondary text on desk",
+      "ratio": 8.33,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse numbers on desk",
+      "ratio": 8.96,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Accent (selection underline) on desk",
+      "ratio": 8.16,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Field outline on desk",
+      "ratio": 4.83,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Error text on desk",
+      "ratio": 9.31,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Success text on desk",
+      "ratio": 11.33,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on lavender highlight",
+      "ratio": 9.2,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse number on lavender highlight",
+      "ratio": 5.58,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Selection underline on lavender highlight",
+      "ratio": 5.08,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on sage highlight",
+      "ratio": 8.4,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse number on sage highlight",
+      "ratio": 5.09,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Selection underline on sage highlight",
+      "ratio": 4.64,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on rose highlight",
+      "ratio": 9.47,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse number on rose highlight",
+      "ratio": 5.74,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Selection underline on rose highlight",
+      "ratio": 5.23,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on sky highlight",
+      "ratio": 9,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse number on sky highlight",
+      "ratio": 5.46,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Selection underline on sky highlight",
+      "ratio": 4.97,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Body text on honey highlight",
+      "ratio": 8.27,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Verse number on honey highlight",
+      "ratio": 5.02,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Selection underline on honey highlight",
+      "ratio": 4.57,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Primary button text (top of gradient)",
+      "ratio": 9.25,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "what": "Primary button text (bottom of gradient)",
+      "ratio": 6.7,
+      "need": 4.5,
+      "pass": true
+    }
+  ]
+}

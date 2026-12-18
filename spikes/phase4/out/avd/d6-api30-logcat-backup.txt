@@ -1,0 +1,301 @@
+12-18 10:14:01.221 I/PackageManager(  517): /system/priv-app/LocalTransport changed; collecting certs
+12-18 10:14:12.671 I/SystemServiceManager(  517): Starting com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:12.899 I/SystemServerTiming(  517): OnBootPhase_480_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:12.899 D/SystemServerTiming(  517): OnBootPhase_480_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:13.050 I/SystemServerTiming(  517): OnBootPhase_500_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:13.050 D/SystemServerTiming(  517): OnBootPhase_500_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:13.502 I/SystemServerTiming(  517): OnBootPhase_520_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:13.502 D/SystemServerTiming(  517): OnBootPhase_520_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:13.670 I/SystemServerTiming(  517): OnBootPhase_550_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:13.670 D/SystemServerTiming(  517): OnBootPhase_550_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:15.426 I/SystemServerTiming(  517): OnBootPhase_600_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:15.426 D/SystemServerTiming(  517): OnBootPhase_600_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:16.489 I/SystemServerTiming(  517): ssm.onStartUser-0_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:16.489 D/SystemServerTiming(  517): ssm.onStartUser-0_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:23.029 I/ActivityManagerTiming(  517): OnBootPhase_1000_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:23.029 D/ActivityManagerTiming(  517): OnBootPhase_1000_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:27.021 I/SystemServerTimingAsync(  517): ssm.onUnlockingUser-0_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:27.021 D/SystemServerTimingAsync(  517): ssm.onUnlockingUser-0_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:27.022 I/BackupManagerService(  517): Starting service for user: 0
+12-18 10:14:27.022 V/BackupManagerService(  517): [UserID:0] Starting with transport com.android.localtransport/.LocalTransport
+12-18 10:14:27.065 D/BackupManagerService(  517): [UserID:0] Started thread backup-0
+12-18 10:14:29.045 V/BackupManagerService(  517): [UserID:0] No ancestral data
+12-18 10:14:29.290 I/BackupManagerService(  517): isBackupEnabled() => false due to absent settings file
+12-18 10:14:29.290 D/BackupManagerService(  517): user:0 readBackupEnableState enabled:false
+12-18 10:14:29.379 I/BackupManagerService(  517): [UserID:0] Backup enabled => false
+12-18 10:14:29.379 D/BackupManagerService(  517): user:0 writeBackupEnableState enable:false
+12-18 10:14:31.089 W/system_server(  517): Long monitor contention with owner backup-0 (1461) at void com.android.server.backup.UserBackupManagerService.dataChangedImpl(java.lang.String, java.util.HashSet)(UserBackupManagerService.java:2596) waiters=0 in void com.android.server.backup.UserBackupManagerService.setBackupEnabled(boolean) for 1.254s
+12-18 10:14:32.014 W/system_server(  517): Long monitor contention with owner backup (695) at void com.android.server.backup.UserBackupManagerService.setBackupEnabled(boolean)(UserBackupManagerService.java:3308) waiters=0 in void com.android.server.backup.UserBackupManagerService.dataChangedImpl(java.lang.String, java.util.HashSet) for 614ms
+12-18 10:14:32.906 I/ActivityManager(  517): Start proc 1888:com.android.localtransport/1000 for service {com.android.localtransport/com.android.localtransport.LocalTransportService}
+12-18 10:14:33.380 I/TransportClient(  517): LocalTransportService#0: Notifying [TransportManager.registerTransport()] transport = IBackupTransport
+12-18 10:14:33.452 D/BackupTransportManager(  517): Transport com.android.localtransport/.LocalTransportService registered
+12-18 10:14:33.452 D/BackupManagerService(  517): [UserID:0] Transport com.android.localtransport/.LocalTransport registered 5088ms after first request (delay = 3000ms)
+12-18 10:14:37.543 I/SystemServerTimingAsync(  517): ssm.onUnlockedUser-0_com.android.server.backup.BackupManagerService$Lifecycle
+12-18 10:14:37.544 D/SystemServerTimingAsync(  517): ssm.onUnlockedUser-0_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+12-18 10:14:52.009 I/BackupManagerService(  517): [UserID:0] Backup enabled => true
+12-18 10:14:52.009 D/BackupManagerService(  517): user:0 writeBackupEnableState enable:true
+12-18 10:14:52.010 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:14:52.010 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:14:52.011 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:15:13.352 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.control token=1 restoreSet=0
+12-18 10:15:13.353 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:15:13.473 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:15:13.474 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:15:13.474 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:15:14.535 I/ActivityManager(  517): Start proc 2406:com.android.localtransport/1000 for service {com.android.localtransport/com.android.localtransport.LocalTransportService}
+12-18 10:15:14.601 I/TransportClient(  517): LocalTransportService#2: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:15:14.605 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:15:17.228 I/JamboProbe( 2445): REPORT seed-local-b-101508 pkg=spike.jambo.probe.control userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:15:23.022 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:15:23.052 I/TransportClient(  517): LocalTransportService#3: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:15:23.178 I/LocalTransport( 2406): Performing non-incremental backup for @pm@
+12-18 10:15:23.271 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{f84b863 spike.jambo.probe.control}
+12-18 10:15:23.273 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.control agent=android.os.BinderProxy@18c15ea
+12-18 10:15:23.274 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@44ed0db
+12-18 10:15:23.290 D/BackupManagerService(  517): Calling doFullBackup() on spike.jambo.probe.control
+12-18 10:15:23.403 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:15:29.680 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.control token=2 restoreSet=1
+12-18 10:15:29.681 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:15:29.683 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:15:29.684 D/BackupManagerService(  517): Starting restore.
+12-18 10:15:29.705 I/TransportClient(  517): LocalTransportService#4: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:15:29.707 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:15:29.726 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:15:29.727 I/BackupManagerService(  517): Restore complete.
+12-18 10:15:29.732 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:15:29.801 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:15:29.801 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:15:29.801 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:15:37.429 I/JamboProbe( 2595): REPORT restored-local-b-101508 pkg=spike.jambo.probe.control userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:15:43.528 I/TransportClient(  517): LocalTransportService#5: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:15:43.534 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:15:52.513 I/TransportClient(  517): LocalTransportService#6: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:15:52.517 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:15:55.640 I/JamboProbe( 2736): REPORT seed-local-a-101546 pkg=spike.jambo.probe.rules userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:16:01.139 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:16:01.161 I/TransportClient(  517): LocalTransportService#7: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:16:01.170 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:16:13.968 I/JamboProbe( 2813): REPORT restored-local-a-101546 pkg=spike.jambo.probe.rules userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:16:19.702 I/TransportClient(  517): LocalTransportService#8: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:16:19.707 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:16:28.380 I/TransportClient(  517): LocalTransportService#9: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:16:28.383 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:16:31.101 I/JamboProbe( 2914): REPORT seed-local-c-101622 pkg=spike.jambo.probe.nobackup userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:16:36.975 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:16:37.000 I/TransportClient(  517): LocalTransportService#10: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:16:37.008 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:16:50.696 I/JamboProbe( 2988): REPORT restored-local-c-101622 pkg=spike.jambo.probe.nobackup userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:16:56.999 I/TransportClient(  517): LocalTransportService#11: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:16:57.002 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:17:06.365 I/TransportClient(  517): LocalTransportService#12: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:17:06.368 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:17:08.666 I/JamboProbe( 3092): REPORT seed-local-d-101700 pkg=spike.jambo.probe.rulescontrol userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:17:14.455 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:17:14.477 I/TransportClient(  517): LocalTransportService#13: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:17:14.485 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:17:27.498 I/JamboProbe( 3164): REPORT restored-local-d-101700 pkg=spike.jambo.probe.rulescontrol userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:17:33.487 I/TransportClient(  517): LocalTransportService#14: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:17:33.491 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:17:41.288 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacyrules token=9 restoreSet=0
+12-18 10:17:41.289 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:17:41.351 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:17:41.351 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:17:41.351 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:17:42.266 I/TransportClient(  517): LocalTransportService#16: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:17:42.270 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:17:44.559 I/JamboProbe( 3265): REPORT seed-local-e-101737 pkg=spike.jambo.probe.legacyrules userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:17:50.429 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:17:50.456 I/TransportClient(  517): LocalTransportService#17: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:17:50.554 I/LocalTransport( 2406): Performing incremental backup for @pm@
+12-18 10:17:50.584 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{82befd1 spike.jambo.probe.legacyrules}
+12-18 10:17:50.590 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.legacyrules agent=android.os.BinderProxy@78ed510
+12-18 10:17:50.591 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@71bc809
+12-18 10:17:50.702 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:17:57.315 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacyrules token=a restoreSet=0
+12-18 10:17:57.315 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:17:57.371 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:17:57.371 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:17:57.371 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:18:05.441 I/JamboProbe( 3342): REPORT restored-local-e-101737 pkg=spike.jambo.probe.legacyrules userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:18:11.358 I/TransportClient(  517): LocalTransportService#19: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:18:11.362 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:18:19.103 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacycontrol token=b restoreSet=0
+12-18 10:18:19.104 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:18:19.181 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:18:19.181 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:18:19.181 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:18:20.517 I/TransportClient(  517): LocalTransportService#21: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:18:20.521 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:18:23.499 I/JamboProbe( 3445): REPORT seed-local-f-101814 pkg=spike.jambo.probe.legacycontrol userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:18:28.489 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:18:28.512 I/TransportClient(  517): LocalTransportService#22: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:18:28.540 I/LocalTransport( 2406): Performing incremental backup for @pm@
+12-18 10:18:28.552 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{7d63027 spike.jambo.probe.legacycontrol}
+12-18 10:18:28.557 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.legacycontrol agent=android.os.BinderProxy@c8bf8be
+12-18 10:18:28.557 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@e56fd1f
+12-18 10:18:28.579 D/BackupManagerService(  517): Calling doFullBackup() on spike.jambo.probe.legacycontrol
+12-18 10:18:28.628 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:18:34.741 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacycontrol token=c restoreSet=1
+12-18 10:18:34.743 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:18:34.743 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:18:34.743 D/BackupManagerService(  517): Starting restore.
+12-18 10:18:34.766 I/TransportClient(  517): LocalTransportService#23: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:18:34.770 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:18:34.801 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:18:34.802 I/BackupManagerService(  517): Restore complete.
+12-18 10:18:34.812 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:18:34.926 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:18:34.926 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:18:34.927 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:18:42.257 I/JamboProbe( 3522): REPORT restored-local-f-101814 pkg=spike.jambo.probe.legacycontrol userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:18:47.652 I/TransportClient(  517): LocalTransportService#24: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:18:47.656 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:19:13.664 V/BackupManagerService(  517): [UserID:0] beginRestoreSession: pkg=null transport=null
+12-18 10:19:13.671 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:19:13.692 I/TransportClient(  517): LocalTransportService#25: Notifying [BH/MSG_RUN_GET_RESTORE_SETS] transport = IBackupTransport
+12-18 10:19:13.702 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:19:13.703 V/BackupManagerService(  517): [UserID:0] Clearing restore session and halting timeout
+12-18 10:20:03.208 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.control token=d restoreSet=1
+12-18 10:20:03.209 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:20:03.209 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:20:03.210 D/BackupManagerService(  517): Starting restore.
+12-18 10:20:03.235 I/TransportClient(  517): LocalTransportService#26: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:20:03.237 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:20:03.254 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:20:03.255 I/BackupManagerService(  517): Restore complete.
+12-18 10:20:03.262 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:20:03.364 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:20:03.365 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:20:03.365 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:20:04.195 I/TransportClient(  517): LocalTransportService#27: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:20:04.200 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:20:07.064 I/JamboProbe( 3658): REPORT seed-local-b-101958 pkg=spike.jambo.probe.control userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:20:12.743 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:20:12.768 I/TransportClient(  517): LocalTransportService#28: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:20:12.786 I/LocalTransport( 2406): Performing incremental backup for @pm@
+12-18 10:20:12.796 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{b7c9750 spike.jambo.probe.control}
+12-18 10:20:12.798 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.control agent=android.os.BinderProxy@bb478b
+12-18 10:20:12.799 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@c0068
+12-18 10:20:12.814 D/BackupManagerService(  517): Calling doFullBackup() on spike.jambo.probe.control
+12-18 10:20:12.849 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:20:18.453 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.control token=e restoreSet=1
+12-18 10:20:18.455 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:20:18.455 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:20:18.456 D/BackupManagerService(  517): Starting restore.
+12-18 10:20:18.479 I/TransportClient(  517): LocalTransportService#29: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:20:18.480 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:20:18.498 I/BackupManagerService(  517): Next restore package: RestoreDescription{spike.jambo.probe.control : STREAM}
+12-18 10:20:18.507 I/BackupManagerService(  517): Sig + version match; taking data
+12-18 10:20:18.509 D/BackupManagerService(  517): Clearing app data preparatory to full restore
+12-18 10:20:18.535 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{d0945ad spike.jambo.probe.control}
+12-18 10:20:18.558 I/ActivityManager(  517): Start proc 3728:spike.jambo.probe.control/u0a143 for backup {android/FullBackupAgent}
+12-18 10:20:18.675 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.control agent=android.os.BinderProxy@d43d65c
+12-18 10:20:18.675 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@85a7d65
+12-18 10:20:18.711 D/BackupManagerService(  517): restoreFinished packageName=spike.jambo.probe.control
+12-18 10:20:18.713 D/BackupManagerService(  517): Restore complete, killing host process of spike.jambo.probe.control
+12-18 10:20:18.715 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:20:18.716 I/BackupManagerService(  517): Restore complete.
+12-18 10:20:18.730 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:20:18.818 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:20:18.818 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:20:18.818 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:20:26.379 I/JamboProbe( 3760): REPORT restored-local-b-101958 pkg=spike.jambo.probe.control userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:20:32.957 I/TransportClient(  517): LocalTransportService#30: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:20:32.960 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:20:42.923 I/TransportClient(  517): LocalTransportService#31: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:20:42.927 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:20:45.250 I/JamboProbe( 3866): REPORT seed-local-a-102037 pkg=spike.jambo.probe.rules userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:20:50.734 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:20:50.771 I/TransportClient(  517): LocalTransportService#32: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:20:50.781 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:21:02.702 I/JamboProbe( 3936): REPORT restored-local-a-102037 pkg=spike.jambo.probe.rules userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:21:09.015 I/TransportClient(  517): LocalTransportService#33: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:21:09.018 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:21:18.342 I/TransportClient(  517): LocalTransportService#34: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:21:18.345 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:21:20.787 I/JamboProbe( 4042): REPORT seed-local-c-102113 pkg=spike.jambo.probe.nobackup userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:21:26.361 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:21:26.390 I/TransportClient(  517): LocalTransportService#35: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:21:26.396 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:21:37.692 I/JamboProbe( 4112): REPORT restored-local-c-102113 pkg=spike.jambo.probe.nobackup userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:21:44.497 I/TransportClient(  517): LocalTransportService#36: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:21:44.500 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:21:53.858 I/TransportClient(  517): LocalTransportService#37: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:21:53.861 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:21:56.343 I/JamboProbe( 4218): REPORT seed-local-d-102148 pkg=spike.jambo.probe.rulescontrol userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:22:01.957 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:22:01.989 I/TransportClient(  517): LocalTransportService#38: Notifying [KVBT.informTransportOfEmptyBackups()] transport = IBackupTransport
+12-18 10:22:01.994 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:22:13.471 I/JamboProbe( 4289): REPORT restored-local-d-102148 pkg=spike.jambo.probe.rulescontrol userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:22:19.659 I/TransportClient(  517): LocalTransportService#39: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:22:19.662 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:22:28.621 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacyrules token=15 restoreSet=0
+12-18 10:22:28.622 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:22:28.679 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:22:28.679 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:22:28.679 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:22:29.460 I/TransportClient(  517): LocalTransportService#41: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:22:29.464 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:22:32.309 I/JamboProbe( 4395): REPORT seed-local-e-102223 pkg=spike.jambo.probe.legacyrules userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:22:37.801 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:22:37.844 I/TransportClient(  517): LocalTransportService#42: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:22:37.860 I/LocalTransport( 2406): Performing incremental backup for @pm@
+12-18 10:22:37.871 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{2d7ac49 spike.jambo.probe.legacyrules}
+12-18 10:22:37.910 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.legacyrules agent=android.os.BinderProxy@7dc6b68
+12-18 10:22:37.954 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@c039b81
+12-18 10:22:38.094 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:22:43.610 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacyrules token=16 restoreSet=0
+12-18 10:22:43.611 V/BackupManagerService(  517): [UserID:0] Finishing install immediately
+12-18 10:22:43.653 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:22:43.653 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:22:43.653 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:22:51.511 I/JamboProbe( 4469): REPORT restored-local-e-102223 pkg=spike.jambo.probe.legacyrules userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:22:58.634 I/TransportClient(  517): LocalTransportService#44: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:22:58.639 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:23:08.021 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacycontrol token=17 restoreSet=1
+12-18 10:23:08.022 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:23:08.024 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:23:08.025 D/BackupManagerService(  517): Starting restore.
+12-18 10:23:08.048 I/TransportClient(  517): LocalTransportService#45: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:23:08.051 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:23:08.092 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:23:08.094 I/BackupManagerService(  517): Restore complete.
+12-18 10:23:08.112 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:23:08.207 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:23:08.208 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:23:08.208 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:23:09.454 I/TransportClient(  517): LocalTransportService#46: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:23:09.463 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport
+12-18 10:23:12.911 I/JamboProbe( 4576): REPORT seed-local-f-102303 pkg=spike.jambo.probe.legacycontrol userdb=yes database=yes sharedpref=yes pack=yes root=yes external=yes
+12-18 10:23:18.402 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:23:18.435 I/TransportClient(  517): LocalTransportService#47: Notifying [KVBT.startTask()] transport = IBackupTransport
+12-18 10:23:18.451 I/LocalTransport( 2406): Performing incremental backup for @pm@
+12-18 10:23:18.462 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{df8d2be spike.jambo.probe.legacycontrol}
+12-18 10:23:18.466 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.legacycontrol agent=android.os.BinderProxy@c331ab1
+12-18 10:23:18.466 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@9ca7b96
+12-18 10:23:18.484 D/BackupManagerService(  517): Calling doFullBackup() on spike.jambo.probe.legacycontrol
+12-18 10:23:18.532 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:23:24.625 V/BackupManagerService(  517): [UserID:0] restoreAtInstall pkg=spike.jambo.probe.legacycontrol token=18 restoreSet=1
+12-18 10:23:24.630 V/BackupManagerService(  517): [UserID:0] Acquired wakelock:*backup*-0-1461
+12-18 10:23:24.630 D/BackupManagerService(  517): MSG_RUN_RESTORE observer=null
+12-18 10:23:24.631 D/BackupManagerService(  517): Starting restore.
+12-18 10:23:24.652 I/TransportClient(  517): LocalTransportService#48: Notifying [PerformUnifiedRestoreTask.startRestore()] transport = IBackupTransport
+12-18 10:23:24.656 D/BackupManagerService(  517): initiateOneRestore packageName=@pm@
+12-18 10:23:24.689 I/BackupManagerService(  517): Next restore package: RestoreDescription{spike.jambo.probe.legacycontrol : STREAM}
+12-18 10:23:24.702 I/BackupManagerService(  517): Sig + version match; taking data
+12-18 10:23:24.704 D/BackupManagerService(  517): Clearing app data preparatory to full restore
+12-18 10:23:24.723 D/BackupManagerService(  517): [UserID:0] awaiting agent for ApplicationInfo{8208e52 spike.jambo.probe.legacycontrol}
+12-18 10:23:24.820 I/ActivityManager(  517): Start proc 4646:spike.jambo.probe.legacycontrol/u0a153 for backup {android/FullBackupAgent}
+12-18 10:23:25.015 D/BackupManagerService(  517): [UserID:0] agentConnected pkg=spike.jambo.probe.legacycontrol agent=android.os.BinderProxy@2c76d4d
+12-18 10:23:25.015 I/BackupManagerService(  517): [UserID:0] got agent android.app.IBackupAgent$Stub$Proxy@8c53002
+12-18 10:23:25.070 D/BackupManagerService(  517): restoreFinished packageName=spike.jambo.probe.legacycontrol
+12-18 10:23:25.074 D/BackupManagerService(  517): Restore complete, killing host process of spike.jambo.probe.legacycontrol
+12-18 10:23:25.098 V/BackupManagerService(  517): No more packages; finishing restore
+12-18 10:23:25.099 I/BackupManagerService(  517): Restore complete.
+12-18 10:23:25.141 V/BackupManagerService(  517): [UserID:0] Released wakelock:*backup*-0-1461
+12-18 10:23:25.191 V/BackupManagerConstants(  517): getFullBackupIntervalMilliseconds(...) returns 86400000
+12-18 10:23:25.191 V/BackupManagerConstants(  517): getFullBackupRequiredNetworkType(...) returns 2
+12-18 10:23:25.191 V/BackupManagerConstants(  517): getFullBackupRequireCharging(...) returns true
+12-18 10:23:33.085 I/JamboProbe( 4678): REPORT restored-local-f-102303 pkg=spike.jambo.probe.legacycontrol userdb=no database=no sharedpref=no pack=no root=no external=no
+12-18 10:23:39.544 I/TransportClient(  517): LocalTransportService#49: Notifying [BMS.updateStateForTransport()] transport = IBackupTransport
+12-18 10:23:39.547 V/BackupManagerService(  517): [UserID:0] selectBackupTransport(transport = com.android.localtransport/.LocalTransport): previous transport = com.android.localtransport/.LocalTransport

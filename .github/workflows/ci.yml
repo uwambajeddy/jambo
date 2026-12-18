@@ -1,0 +1,60 @@
+# M2a continuous integration (blueprint Section 13). No secrets, no signing, no uploads.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Types, lint, tests, fixture packs, content guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Builds the synthetic packs and route types, then: tsc, ESLint, Prettier, Node and Jest
+      # tests, pack verification (development profile), and the no-real-Bible-text guard.
+      - run: npm run check
+      - name: Production profile refuses fixture packs
+        run: |
+          if node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON content/pipeline/verify-packs.ts --profile=production; then
+            echo "verify-packs accepted fixture packs for production" >&2
+            exit 1
+          fi
+      - name: Production config is blocked until DEC-02
+        run: |
+          if JAMBO_PROFILE=production npx expo config --type public > /dev/null 2>&1; then
+            echo "production config resolved with the placeholder application ID" >&2
+            exit 1
+          fi
+
+  release-manifest:
+    name: Release manifest audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: npm ci
+      # expo prebuild, Gradle :app:processReleaseMainManifest, then the audit in scripts/releaseAudit.ts.
+      - run: npm run release:manifest-check

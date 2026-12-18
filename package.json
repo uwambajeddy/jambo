@@ -1,0 +1,69 @@
+{
+  "name": "jambo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Jambo Bible: a free, local-first, offline Bible reader for Android.",
+  "main": "expo-router/entry",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "npm run prepare:app && expo start --dev-client",
+    "android": "npm run prepare:app && expo run:android",
+    "prepare:app": "npm run packs:build && npm run routes:types",
+    "routes:types": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-route-types.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run test:node && npm run test:app",
+    "test:app": "jest",
+    "test:node": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"src/**/*.test.ts\" \"content/**/*.test.ts\" \"scripts/**/*.test.ts\"",
+    "packs:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON content/pipeline/build-fixture-packs.ts",
+    "packs:verify": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON content/pipeline/verify-packs.ts",
+    "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-repo-content.ts",
+    "check": "npm run prepare:app && npm run typecheck && npm run lint && npm run format:check && npm test && npm run packs:verify && npm run check:content",
+    "release:manifest-check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-release-manifest.ts"
+  },
+  "dependencies": {
+    "expo": "58.1.4",
+    "expo-asset": "58.0.21",
+    "expo-build-properties": "58.0.12",
+    "expo-constants": "58.0.16",
+    "expo-crypto": "58.0.9",
+    "expo-dev-client": "58.0.23",
+    "expo-file-system": "58.0.18",
+    "expo-font": "58.0.12",
+    "expo-linking": "58.0.17",
+    "expo-router": "58.1.1",
+    "expo-sqlite": "58.0.19",
+    "expo-status-bar": "58.0.6",
+    "expo-system-ui": "58.0.7",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "5.11.1",
+    "react-native-screens": "4.31.0",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "14.1.1",
+    "@types/jest": "30.0.0",
+    "@types/react": "19.3.4",
+    "eslint": "9.39.5",
+    "eslint-config-expo": "58.0.4",
+    "jest": "30.5.2",
+    "jest-expo": "58.0.17",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3"
+  },
+  "expo": {
+    "autolinking": {
+      "exclude": [
+        "react-native-reanimated",
+        "react-native-worklets",
+        "react-native-gesture-handler"
+      ]
+    }
+  }
+}

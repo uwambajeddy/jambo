@@ -1,0 +1,28 @@
+{
+  "note": "Single source for the P0 release permission policy (blueprint Section 8). Read by plugins/with-release-permissions.js and scripts/check-release-manifest.ts.",
+  "removeInRelease": [
+    {
+      "name": "android.permission.INTERNET",
+      "why": "DEC-12, approved 18 Dec 2026: no INTERNET permission in the P0 release build. Development builds keep it for the bundler."
+    },
+    {
+      "name": "android.permission.ACCESS_NETWORK_STATE",
+      "why": "DEC-12 and NFR-028: release builds never inspect the network."
+    },
+    {
+      "name": "android.permission.SYSTEM_ALERT_WINDOW",
+      "why": "Added by React Native's debug tooling only; Read first permissions never reach P0 (RF-002)."
+    }
+  ],
+  "neverAllowed": [
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.USE_EXACT_ALARM",
+    "android.permission.PACKAGE_USAGE_STATS",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE"
+  ],
+  "allowInRelease": ["${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"]
+}

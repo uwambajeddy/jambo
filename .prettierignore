@@ -1,0 +1,10 @@
+node_modules/
+android/
+ios/
+build/
+.expo/
+spikes/
+Illustrations/
+package-lock.json
+assets/fonts/
+expo-env.d.ts

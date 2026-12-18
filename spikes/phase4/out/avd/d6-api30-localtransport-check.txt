@@ -1,0 +1,8 @@
+# Android 11 (API 30) AOSP virtual device, 2026-12-18T10:24:18+02:00. Which settings the built-in local test transport understands:
+# strings counted in /system/priv-app/LocalTransport/LocalTransport.apk classes.dex
+is_device_transfer: 0
+fake_encryption_flag: 1
+is_encrypted: 0
+non_incremental_only: 1
+# is_device_transfer absent: device-to-device transfer cannot be simulated with this transport on Android 11.
+# Backup Manager was disabled by default on this image; enabled with 'bmgr enable true' before the tests.

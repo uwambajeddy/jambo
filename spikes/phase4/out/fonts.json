@@ -1,0 +1,1520 @@
+{
+  "when": "2026-12-18T06:16:04.019Z",
+  "environment": "desktop (font file analysis, no rendering)",
+  "results": [
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/literata-3.103/fonts/ttf/Literata-Regular.ttf",
+      "bytes": 319964,
+      "family": "Literata",
+      "subfamily": "Regular",
+      "version": "Version 3.103; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "licenceUrl": "https://scripts.sil.org/OFL",
+      "cmapFormat": 4,
+      "glyphs": 1789,
+      "codepoints": 1163,
+      "metrics": {
+        "upm": 1000,
+        "hhea": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1177,
+          "descent": 308
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "Â",
+          "yMax": 934,
+          "aboveHheaAscender": -243,
+          "aboveWinAscent": -243
+        },
+        "deepest": {
+          "char": "g",
+          "yMin": -230,
+          "belowHheaDescender": -78,
+          "belowWinDescent": -78
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": [
+              "U+202F  "
+            ]
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": [
+              "U+2011 ‑"
+            ]
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "case",
+          "cpsp",
+          "kern",
+          "mark"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": true,
+          "smcp": true,
+          "c2sc": true,
+          "tnum": true,
+          "pnum": true,
+          "lnum": true,
+          "onum": true,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": false,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/literata-3.103/fonts/ttf/Literata-Italic.ttf",
+      "bytes": 304104,
+      "family": "Literata",
+      "subfamily": "Italic",
+      "version": "Version 3.103; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "licenceUrl": "https://scripts.sil.org/OFL",
+      "cmapFormat": 4,
+      "glyphs": 1769,
+      "codepoints": 1163,
+      "metrics": {
+        "upm": 1000,
+        "hhea": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1177,
+          "descent": 308
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "Â",
+          "yMax": 933,
+          "aboveHheaAscender": -244,
+          "aboveWinAscent": -244
+        },
+        "deepest": {
+          "char": "g",
+          "yMin": -230,
+          "belowHheaDescender": -78,
+          "belowWinDescent": -78
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": [
+              "U+202F  "
+            ]
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": [
+              "U+2011 ‑"
+            ]
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "case",
+          "cpsp",
+          "kern",
+          "mark"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": true,
+          "smcp": true,
+          "c2sc": true,
+          "tnum": true,
+          "pnum": true,
+          "lnum": true,
+          "onum": true,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": false,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/literata-3.103/fonts/ttf/Literata-Medium.ttf",
+      "bytes": 328128,
+      "family": "Literata Medium",
+      "subfamily": "Regular",
+      "version": "Version 3.103; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "licenceUrl": "https://scripts.sil.org/OFL",
+      "cmapFormat": 4,
+      "glyphs": 1789,
+      "codepoints": 1163,
+      "metrics": {
+        "upm": 1000,
+        "hhea": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1177,
+          "descent": 308
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "Â",
+          "yMax": 941,
+          "aboveHheaAscender": -236,
+          "aboveWinAscent": -236
+        },
+        "deepest": {
+          "char": "ç",
+          "yMin": -234,
+          "belowHheaDescender": -74,
+          "belowWinDescent": -74
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": [
+              "U+202F  "
+            ]
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": [
+              "U+2011 ‑"
+            ]
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "case",
+          "cpsp",
+          "kern",
+          "mark"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": true,
+          "smcp": true,
+          "c2sc": true,
+          "tnum": true,
+          "pnum": true,
+          "lnum": true,
+          "onum": true,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": false,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/literata-3.103/fonts/ttf/Literata-SemiBold.ttf",
+      "bytes": 329068,
+      "family": "Literata SemiBold",
+      "subfamily": "Regular",
+      "version": "Version 3.103; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "licenceUrl": "https://scripts.sil.org/OFL",
+      "cmapFormat": 4,
+      "glyphs": 1789,
+      "codepoints": 1163,
+      "metrics": {
+        "upm": 1000,
+        "hhea": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1177,
+          "descent": 308
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "Â",
+          "yMax": 947,
+          "aboveHheaAscender": -230,
+          "aboveWinAscent": -230
+        },
+        "deepest": {
+          "char": "ç",
+          "yMin": -238,
+          "belowHheaDescender": -70,
+          "belowWinDescent": -70
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": [
+              "U+202F  "
+            ]
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": [
+              "U+2011 ‑"
+            ]
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "case",
+          "cpsp",
+          "kern",
+          "mark"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": true,
+          "smcp": true,
+          "c2sc": true,
+          "tnum": true,
+          "pnum": true,
+          "lnum": true,
+          "onum": true,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": false,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/literata-3.103/fonts/ttf/Literata-Bold.ttf",
+      "bytes": 331304,
+      "family": "Literata",
+      "subfamily": "Bold",
+      "version": "Version 3.103; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "licenceUrl": "https://scripts.sil.org/OFL",
+      "cmapFormat": 4,
+      "glyphs": 1789,
+      "codepoints": 1163,
+      "metrics": {
+        "upm": 1000,
+        "hhea": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1177,
+          "descender": -308,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1177,
+          "descent": 308
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "Â",
+          "yMax": 956,
+          "aboveHheaAscender": -221,
+          "aboveWinAscent": -221
+        },
+        "deepest": {
+          "char": "ç",
+          "yMin": -243,
+          "belowHheaDescender": -65,
+          "belowWinDescent": -65
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": [
+              "U+202F  "
+            ]
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": [
+              "U+2011 ‑"
+            ]
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "case",
+          "cpsp",
+          "kern",
+          "mark"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": true,
+          "smcp": true,
+          "c2sc": true,
+          "tnum": true,
+          "pnum": true,
+          "lnum": true,
+          "onum": true,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": false,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/inter-4.1/extras/ttf/Inter-Regular.ttf",
+      "bytes": 411640,
+      "family": "Inter",
+      "subfamily": "Regular",
+      "version": "Version 4.001;git-9221beed3",
+      "copyright": "Copyright 2016 The Inter Project Authors",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "licenceUrl": "http://scripts.sil.org/OFL",
+      "cmapFormat": 12,
+      "glyphs": 2937,
+      "codepoints": 2852,
+      "metrics": {
+        "upm": 2048,
+        "hhea": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1984,
+          "descent": 494
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "|",
+          "yMax": 1970,
+          "aboveHheaAscender": -14,
+          "aboveWinAscent": -14
+        },
+        "deepest": {
+          "char": "|",
+          "yMin": -480,
+          "belowHheaDescender": -14,
+          "belowWinDescent": -14
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": []
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": []
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "cpsp",
+          "kern",
+          "mark",
+          "mkmk"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": false,
+          "smcp": false,
+          "c2sc": false,
+          "tnum": true,
+          "pnum": true,
+          "lnum": false,
+          "onum": false,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": true,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/inter-4.1/extras/ttf/Inter-Italic.ttf",
+      "bytes": 417388,
+      "family": "Inter",
+      "subfamily": "Italic",
+      "version": "Version 4.001;git-9221beed3",
+      "copyright": "Copyright 2016 The Inter Project Authors",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "licenceUrl": "http://scripts.sil.org/OFL",
+      "cmapFormat": 12,
+      "glyphs": 2901,
+      "codepoints": 2816,
+      "metrics": {
+        "upm": 2048,
+        "hhea": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1984,
+          "descent": 494
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "|",
+          "yMax": 1970,
+          "aboveHheaAscender": -14,
+          "aboveWinAscent": -14
+        },
+        "deepest": {
+          "char": "|",
+          "yMin": -480,
+          "belowHheaDescender": -14,
+          "belowWinDescent": -14
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": []
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": []
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "cpsp",
+          "kern",
+          "mark",
+          "mkmk"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": false,
+          "smcp": false,
+          "c2sc": false,
+          "tnum": true,
+          "pnum": true,
+          "lnum": false,
+          "onum": false,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": true,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/inter-4.1/extras/ttf/Inter-Medium.ttf",
+      "bytes": 417300,
+      "family": "Inter Medium",
+      "subfamily": "Regular",
+      "version": "Version 4.001;git-9221beed3",
+      "copyright": "Copyright 2016 The Inter Project Authors",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "licenceUrl": "http://scripts.sil.org/OFL",
+      "cmapFormat": 12,
+      "glyphs": 2937,
+      "codepoints": 2852,
+      "metrics": {
+        "upm": 2048,
+        "hhea": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1984,
+          "descent": 494
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "|",
+          "yMax": 1970,
+          "aboveHheaAscender": -14,
+          "aboveWinAscent": -14
+        },
+        "deepest": {
+          "char": "|",
+          "yMin": -480,
+          "belowHheaDescender": -14,
+          "belowWinDescent": -14
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": []
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": []
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "cpsp",
+          "kern",
+          "mark",
+          "mkmk"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": false,
+          "smcp": false,
+          "c2sc": false,
+          "tnum": true,
+          "pnum": true,
+          "lnum": false,
+          "onum": false,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": true,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/inter-4.1/extras/ttf/Inter-SemiBold.ttf",
+      "bytes": 419744,
+      "family": "Inter SemiBold",
+      "subfamily": "Regular",
+      "version": "Version 4.001;git-9221beed3",
+      "copyright": "Copyright 2016 The Inter Project Authors",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "licenceUrl": "http://scripts.sil.org/OFL",
+      "cmapFormat": 12,
+      "glyphs": 2937,
+      "codepoints": 2852,
+      "metrics": {
+        "upm": 2048,
+        "hhea": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1984,
+          "descent": 494
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "|",
+          "yMax": 1970,
+          "aboveHheaAscender": -14,
+          "aboveWinAscent": -14
+        },
+        "deepest": {
+          "char": "|",
+          "yMin": -480,
+          "belowHheaDescender": -14,
+          "belowWinDescent": -14
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": []
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": []
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "cpsp",
+          "kern",
+          "mark",
+          "mkmk"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": false,
+          "smcp": false,
+          "c2sc": false,
+          "tnum": true,
+          "pnum": true,
+          "lnum": false,
+          "onum": false,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": true,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    },
+    {
+      "file": "C:/Users/Eddy/Documents/GitHub/jambo/spikes/phase4/vendor/inter-4.1/extras/ttf/Inter-Bold.ttf",
+      "bytes": 420428,
+      "family": "Inter",
+      "subfamily": "Bold",
+      "version": "Version 4.001;git-9221beed3",
+      "copyright": "Copyright 2016 The Inter Project Authors",
+      "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "licenceUrl": "http://scripts.sil.org/OFL",
+      "cmapFormat": 12,
+      "glyphs": 2937,
+      "codepoints": 2852,
+      "metrics": {
+        "upm": 2048,
+        "hhea": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "typo": {
+          "ascender": 1984,
+          "descender": -494,
+          "lineGap": 0
+        },
+        "win": {
+          "ascent": 1984,
+          "descent": 494
+        },
+        "useTypoMetrics": true
+      },
+      "extremes": {
+        "tallest": {
+          "char": "|",
+          "yMax": 1970,
+          "aboveHheaAscender": -14,
+          "aboveWinAscent": -14
+        },
+        "deepest": {
+          "char": "|",
+          "yMin": -480,
+          "belowHheaDescender": -14,
+          "belowWinDescent": -14
+        }
+      },
+      "coverage": {
+        "required": {
+          "Basic Latin": {
+            "total": 95,
+            "missing": []
+          },
+          "French letters": {
+            "total": 32,
+            "missing": []
+          },
+          "French punctuation and spaces": {
+            "total": 14,
+            "missing": []
+          },
+          "Swahili and Kinyarwanda (Latin with apostrophe)": {
+            "total": 3,
+            "missing": []
+          },
+          "Scripture typography": {
+            "total": 17,
+            "missing": []
+          },
+          "Numbers and UI symbols": {
+            "total": 17,
+            "missing": []
+          }
+        },
+        "optional": {
+          "Tone-marked vowels (dictionaries only)": {
+            "total": 20,
+            "missing": []
+          },
+          "Combining acute, grave, circumflex, caron": {
+            "total": 4,
+            "missing": []
+          },
+          "Arrows": {
+            "total": 4,
+            "missing": []
+          },
+          "Superscript digits": {
+            "total": 10,
+            "missing": []
+          }
+        }
+      },
+      "features": {
+        "gsub": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "gpos": [
+          "cpsp",
+          "kern",
+          "mark",
+          "mkmk"
+        ],
+        "ofInterest": {
+          "kern": true,
+          "liga": false,
+          "smcp": false,
+          "c2sc": false,
+          "tnum": true,
+          "pnum": true,
+          "lnum": false,
+          "onum": false,
+          "case": true,
+          "ss01": true,
+          "sups": true,
+          "frac": true,
+          "mark": true,
+          "mkmk": true,
+          "locl": true,
+          "ccmp": true
+        }
+      }
+    }
+  ]
+}

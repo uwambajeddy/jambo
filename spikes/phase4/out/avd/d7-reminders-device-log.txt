@@ -1,0 +1,28 @@
+1797575961131 ARMED id=4 wall=08:42 method=window zone=Africa/Johannesburg at=2026-12-18T08:42+02:00[Africa/Johannesburg] why=schedule
+1797575965031 ARMED id=5 wall=08:42 method=idle zone=Africa/Johannesburg at=2026-12-18T08:42+02:00[Africa/Johannesburg] why=schedule
+1797576236291 FIRED id=5 wall=08:42 method=idle planned=1797576120000 actual=1797576236258 delaySec=116 zone=Africa/Johannesburg local=2026-12-18T08:43:56.260683
+1797576933674 FIRED id=4 wall=08:42 method=window planned=1797576120000 actual=1797576933567 delaySec=813 zone=Africa/Johannesburg local=2026-12-18T08:55:33.568967
+1797576980644 ARMED id=6 wall=09:04 method=window zone=Africa/Johannesburg at=2026-12-18T09:04+02:00[Africa/Johannesburg] why=schedule
+1797576984162 ARMED id=7 wall=09:04 method=idle zone=Africa/Johannesburg at=2026-12-18T09:04+02:00[Africa/Johannesburg] why=schedule
+1797577184156 EVENT android.intent.action.BOOT_COMPLETED
+1797577184608 ARMED id=6 wall=09:04 method=window zone=Africa/Johannesburg at=2026-12-18T09:04+02:00[Africa/Johannesburg] why=android.intent.action.BOOT_COMPLETED
+1797577184895 ARMED id=7 wall=09:04 method=idle zone=Africa/Johannesburg at=2026-12-18T09:04+02:00[Africa/Johannesburg] why=android.intent.action.BOOT_COMPLETED
+1797577531110 FIRED id=7 wall=09:04 method=idle planned=1797577440000 actual=1797577531085 delaySec=91 zone=Africa/Johannesburg local=2026-12-18T09:05:31.085743
+1797577531150 FIRED id=6 wall=09:04 method=window planned=1797577440000 actual=1797577531140 delaySec=91 zone=Africa/Johannesburg local=2026-12-18T09:05:31.140346
+1797577705620 ARMED id=8 wall=09:15 method=idle zone=Africa/Johannesburg at=2026-12-18T09:15+02:00[Africa/Johannesburg] why=schedule
+1797577718164 EVENT android.intent.action.MY_PACKAGE_REPLACED
+1797577718425 ARMED id=8 wall=09:15 method=idle zone=Africa/Johannesburg at=2026-12-18T09:15+02:00[Africa/Johannesburg] why=android.intent.action.MY_PACKAGE_REPLACED
+1797578135387 FIRED id=8 wall=09:15 method=idle planned=1797578100000 actual=1797578135244 delaySec=35 zone=Africa/Johannesburg local=2026-12-18T09:15:35.248455
+1797578209477 EVENT android.intent.action.TIMEZONE_CHANGED
+1797578215708 ARMED id=9 wall=10:57 method=idle zone=Africa/Nairobi at=2026-12-18T10:57+03:00[Africa/Nairobi] why=schedule
+1797578219476 ARMED id=10 wall=10:57 method=window zone=Africa/Nairobi at=2026-12-18T10:57+03:00[Africa/Nairobi] why=schedule
+1797578264251 EVENT android.intent.action.TIMEZONE_CHANGED
+1797578264357 ARMED id=9 wall=10:57 method=idle zone=Asia/Tehran at=2026-12-18T10:57+03:30[Asia/Tehran] why=android.intent.action.TIMEZONE_CHANGED
+1797578264417 ARMED id=10 wall=10:57 method=window zone=Asia/Tehran at=2026-12-18T10:57+03:30[Asia/Tehran] why=android.intent.action.TIMEZONE_CHANGED
+1797578279176 ARMED id=11 wall=10:30 method=idle zone=Asia/Tehran at=2026-12-19T10:30+03:30[Asia/Tehran] why=schedule
+1797578282549 ARMED id=12 wall=10:30 method=window zone=Asia/Tehran at=2026-12-19T10:30+03:30[Asia/Tehran] why=schedule
+1797579092429 FIRED id=10 wall=10:57 method=window planned=1797578820000 actual=1797579092403 delaySec=272 zone=Asia/Tehran local=2026-12-18T11:01:32.403343
+1797579092478 FIRED id=9 wall=10:57 method=idle planned=1797578820000 actual=1797579092457 delaySec=272 zone=Asia/Tehran local=2026-12-18T11:01:32.457728
+1797579283915 EVENT android.intent.action.TIMEZONE_CHANGED
+1797579284023 ARMED id=11 wall=10:30 method=idle zone=Africa/Johannesburg at=2026-12-18T10:30+02:00[Africa/Johannesburg] why=android.intent.action.TIMEZONE_CHANGED
+1797579284077 ARMED id=12 wall=10:30 method=window zone=Africa/Johannesburg at=2026-12-18T10:30+02:00[Africa/Johannesburg] why=android.intent.action.TIMEZONE_CHANGED

@@ -1,0 +1,54 @@
+# Captured 2026-12-18T09:36:14+02:00 from the Android 16 virtual device; device time: Fri Dec 18 09:36:15 SAST 2026
+# ids 11/12 armed for 10:30 today (about 55 min ahead); ids 13/14 armed for 09:00 tomorrow (about 23.4 h ahead). idle = setAndAllowWhileIdle, window = setWindow 10 min.
+      listener=android.app.AlarmManager$ListenerWrapper@40da022
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC_WAKEUP #12: Alarm{40c2fea type 0 origWhen 1797582600000 whenElapsed 5592383 spike.jambo.probe.rules}
+      tag=*walarm*:spike.jambo.probe.REMINDER
+      type=RTC_WAKEUP origWhen=2026-12-18 10:30:00.000 window=+41m27s56ms repeatInterval=0 count=0 flags=0x20
+      policyWhenElapsed: requester=+53m44s201ms app_standby=-1m31s787ms device_idle=-- battery_saver=-1m31s787ms
+      whenElapsed=+53m44s201ms maxWhenElapsed=+1h35m11s257ms
+      operation=PendingIntent{8c5e2db: PendingIntentRecord{30c1005 spike.jambo.probe.rules broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=-1, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=1, android:broadcast.flags=8}]
+    RTC_WAKEUP #13: Alarm{7c28178 type 0 origWhen 1797582600000 whenElapsed 5592383 spike.jambo.probe.rules}
+      tag=*walarm*:spike.jambo.probe.REMINDER
+      type=RTC_WAKEUP origWhen=2026-12-18 10:30:00.000 window=+10m0s0ms repeatInterval=0 count=0 flags=0x0
+      policyWhenElapsed: requester=+53m44s201ms app_standby=-1m31s725ms device_idle=-- battery_saver=-1m31s725ms
+      whenElapsed=+53m44s201ms maxWhenElapsed=+1h3m44s201ms
+      operation=PendingIntent{c13e051: PendingIntentRecord{cc02768 spike.jambo.probe.rules broadcastIntent}}
+    ELAPSED #14: Alarm{94aa1ca type 3 origWhen 14456463 whenElapsed 14456463 android}
+      tag=*alarm*:PowerStats
+      type=ELAPSED origWhen=+3h21m28s281ms window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x8
+--
+      whenElapsed=+23h22m42s943ms maxWhenElapsed=+1d0h22m42s943ms
+      listener=android.os.BinderProxy@bb4d4da
+    RTC_WAKEUP #35: Alarm{b5933b9 type 0 origWhen 1797663600000 whenElapsed 86592382 spike.jambo.probe.rules}
+      tag=*walarm*:spike.jambo.probe.REMINDER
+      type=RTC_WAKEUP origWhen=2026-12-19 09:00:00.000 window=+10m0s0ms repeatInterval=0 count=0 flags=0x0
+      policyWhenElapsed: requester=+23h23m44s200ms app_standby=-4s578ms device_idle=-- battery_saver=-4s578ms
+      whenElapsed=+23h23m44s200ms maxWhenElapsed=+23h33m44s200ms
+      operation=PendingIntent{cd393fe: PendingIntentRecord{1a1975f spike.jambo.probe.rules broadcastIntent}}
+    RTC_WAKEUP #36: Alarm{6695ac type 0 origWhen 1797663600000 whenElapsed 86592383 spike.jambo.probe.rules}
+      tag=*walarm*:spike.jambo.probe.REMINDER
+      type=RTC_WAKEUP origWhen=2026-12-19 09:00:00.000 window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x20
+      policyWhenElapsed: requester=+23h23m44s201ms app_standby=-8s231ms device_idle=-- battery_saver=-8s232ms
+      whenElapsed=+23h23m44s201ms maxWhenElapsed=+1d0h23m44s201ms
+      operation=PendingIntent{c505275: PendingIntentRecord{2d0f20a spike.jambo.probe.rules broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=-1, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=1, android:broadcast.flags=8}]
+    ELAPSED #37: Alarm{9be003c type 3 origWhen 86609426 whenElapsed 86609426 com.google.android.gms}
+      tag=*alarm*:com.google.android.gms.stats.eastworld.action.EASTWORLD_ALARM
+--
+    com.google.android.configupdater, u0: -20m40s683ms, 
+    com.google.android.gms, u0: -56s692ms, -1m18s607ms, -1m25s800ms, -4m43s473ms, -4m57s661ms, -10m2s265ms, -10m56s737ms, -15m21s7ms, -16m13s384ms, -17m42s667ms, -17m54s25ms, -18m19s552ms, -19m16s143ms, -20m40s683ms, -20m56s744ms, -22m16s21ms, -25m59s497ms, -27m1s158ms, -27m27s258ms, -30m33s682ms, -30m44s733ms, -30m58s727ms, -31m5s731ms, -32m7s560ms, -32m59s954ms, -34m8s730ms, -34m56s993ms, -35m16s380ms, -35m17s509ms, -35m53s284ms, -35m58s601ms, -36m8s536ms, -36m38s178ms, -36m43s37ms, -37m4s286ms, -37m8s896ms, -37m10s317ms, 
+    spike.jambo.probe.rules, u0: -4m43s473ms, -20m40s683ms, -30m44s733ms, 
+  
+  Temporary Quota Reserves:
+  
+--
+    +5s6ms 1 wakes 1 alarms, last -37m8s455ms:
+      *walarm*:ReverseChargingControl
+  u0a230:spike.jambo.probe.rules +642ms running, 5 wakeups:
+    +642ms 5 wakes 5 alarms, last -4m43s473ms:
+      *walarm*:spike.jambo.probe.REMINDER
+  
+  Alarm manager stats:
+    REORDER_ALARMS_FOR_STANDBY: count=92, total=63.3ms, avg=0.688ms, max calls/s=2 max dur/s=27.1ms max time=27.1ms
