@@ -1,0 +1,14 @@
+# Keep LF in the repository and in every working copy, so Prettier's
+# end-of-line check passes on Windows clones too.
+* text=auto eol=lf
+
+# Binary files: never convert.
+*.png binary
+*.jpg binary
+*.webp binary
+*.ttf binary
+*.otf binary
+*.tar binary
+*.db binary
+*.jar binary
+*.apk binary
