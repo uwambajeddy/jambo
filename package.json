@@ -23,7 +23,9 @@
     "packs:verify": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON content/pipeline/verify-packs.ts",
     "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-repo-content.ts",
     "check": "npm run prepare:app && npm run typecheck && npm run lint && npm run format:check && npm test && npm run packs:verify && npm run check:content",
-    "release:manifest-check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-release-manifest.ts"
+    "release:manifest-check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-release-manifest.ts",
+    "phone:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-phone-apk.ts",
+    "phone:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/phone-check.ts"
   },
   "dependencies": {
     "expo": "58.1.4",

@@ -1,0 +1,447 @@
+{
+  "kind": "jambo-phone-check",
+  "version": 1,
+  "date": "2026-12-18",
+  "slot": "2",
+  "evidence": "physical phone",
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S928N",
+    "android": "17",
+    "apiLevel": 37,
+    "abis": ["arm64-v8a"],
+    "ramGb": 10.8,
+    "screen": "1080x2340"
+  },
+  "build": {
+    "profile": "preview (release mode, synthetic fixture packs)",
+    "apk": "jambo-preview-arm64-v8a.apk",
+    "apkBytes": 39534717,
+    "apkSha256": "c8dacff841e3c924ecc7ab46f91bbd62557b92a264cd37903f2c512e425e9bc2",
+    "commit": "6683e22 with uncommitted changes"
+  },
+  "installMs": 237129,
+  "firstLaunch": {
+    "launch": {
+      "status": "ok",
+      "launchState": "COLD",
+      "totalTimeMs": 134,
+      "waitTimeMs": 135
+    },
+    "startToHomeReadyMs": 454,
+    "jsStartToHomeReadyMs": 263,
+    "boot": {
+      "userDbMs": 17.90182301402092,
+      "packsMs": 179.65453100204468,
+      "totalMs": 197.5563540160656,
+      "packs": [
+        {
+          "id": "TSTA",
+          "status": "installed",
+          "repaired": false,
+          "timings": {
+            "copyMs": 82.72885501384735,
+            "sha256Ms": 10.32031199336052,
+            "verifyMs": 1.501822978258133,
+            "totalMs": 96.61463499069214
+          }
+        },
+        {
+          "id": "TSTB",
+          "status": "installed",
+          "repaired": false,
+          "timings": {
+            "copyMs": 68.05255198478699,
+            "sha256Ms": 11.101458996534348,
+            "verifyMs": 1.4057819843292236,
+            "totalMs": 82.39463600516319
+          }
+        }
+      ]
+    }
+  },
+  "coldStarts": {
+    "runs": 20,
+    "amStartTotalTimeMs": {
+      "n": 20,
+      "median": 126,
+      "p95": 142,
+      "max": 160
+    },
+    "startToHomeReadyMs": {
+      "n": 20,
+      "median": 229,
+      "p95": 244,
+      "max": 248
+    },
+    "jsStartToHomeReadyMs": {
+      "n": 20,
+      "median": 73,
+      "p95": 82,
+      "max": 82
+    },
+    "launchStates": ["COLD"]
+  },
+  "benchmark": {
+    "kind": "jambo-benchmark",
+    "version": 1,
+    "profile": "preview",
+    "device": {
+      "manufacturer": "samsung",
+      "model": "SM-S928N",
+      "release": "17",
+      "apiLevel": 37
+    },
+    "boot": {
+      "userDbMs": 3.276197999715805,
+      "packsMs": 3.9200519919395447,
+      "totalMs": 7.19624999165535
+    },
+    "packId": "TSTB",
+    "pack": {
+      "chapters": [
+        {
+          "ref": "PSA 119",
+          "verses": 176,
+          "blocks": 345,
+          "loadMs": {
+            "n": 100,
+            "median": 1.26,
+            "p95": 2,
+            "max": 2.41
+          }
+        },
+        {
+          "ref": "ISA 40",
+          "verses": 31,
+          "blocks": 68,
+          "loadMs": {
+            "n": 100,
+            "median": 0.32,
+            "p95": 0.36,
+            "max": 0.88
+          }
+        },
+        {
+          "ref": "GEN 1",
+          "verses": 31,
+          "blocks": 10,
+          "loadMs": {
+            "n": 100,
+            "median": 0.29,
+            "p95": 0.75,
+            "max": 1.08
+          }
+        },
+        {
+          "ref": "EST 8",
+          "verses": 17,
+          "blocks": 6,
+          "loadMs": {
+            "n": 100,
+            "median": 0.19,
+            "p95": 0.87,
+            "max": 1.11
+          }
+        },
+        {
+          "ref": "PSA 117",
+          "verses": 2,
+          "blocks": 5,
+          "loadMs": {
+            "n": 100,
+            "median": 0.38,
+            "p95": 0.61,
+            "max": 0.96
+          }
+        }
+      ],
+      "searches": [
+        {
+          "label": "most common word",
+          "input": "giol",
+          "total": 28102,
+          "firstPage": 50,
+          "firstPageMs": {
+            "n": 30,
+            "median": 1.36,
+            "p95": 1.98,
+            "max": 2.08
+          },
+          "countMs": {
+            "n": 15,
+            "median": 1.97,
+            "p95": 2,
+            "max": 2
+          }
+        },
+        {
+          "label": "rank-20 word",
+          "input": "groum",
+          "total": 2571,
+          "firstPage": 50,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.47,
+            "p95": 0.53,
+            "max": 0.54
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.2,
+            "p95": 0.21,
+            "max": 0.21
+          }
+        },
+        {
+          "label": "rank-500 word",
+          "input": "nambrou",
+          "total": 111,
+          "firstPage": 50,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.69,
+            "p95": 0.85,
+            "max": 1.13
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.15,
+            "p95": 0.16,
+            "max": 0.16
+          }
+        },
+        {
+          "label": "rare word",
+          "input": "lubruthsi",
+          "total": 6,
+          "firstPage": 6,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.1,
+            "p95": 0.1,
+            "max": 0.12
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.04,
+            "p95": 0.04,
+            "max": 0.04
+          }
+        },
+        {
+          "label": "prefix \"forgiv\"",
+          "input": "forgiv",
+          "total": 298,
+          "firstPage": 50,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.69,
+            "p95": 0.75,
+            "max": 1.45
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.19,
+            "p95": 0.24,
+            "max": 0.24
+          }
+        },
+        {
+          "label": "2-letter prefix \"fo\"",
+          "input": "fo",
+          "total": 5561,
+          "firstPage": 50,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.66,
+            "p95": 1.42,
+            "max": 1.44
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.4,
+            "p95": 0.48,
+            "max": 0.48
+          }
+        },
+        {
+          "label": "two words",
+          "input": "ste forous",
+          "total": 30,
+          "firstPage": 30,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.63,
+            "p95": 0.98,
+            "max": 0.98
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.13,
+            "p95": 0.36,
+            "max": 0.36
+          }
+        },
+        {
+          "label": "three words, last partial",
+          "input": "cha wageth gus",
+          "total": 4,
+          "firstPage": 4,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.71,
+            "p95": 0.88,
+            "max": 0.93
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.28,
+            "p95": 0.37,
+            "max": 0.37
+          }
+        },
+        {
+          "label": "accented \"Lumière\"",
+          "input": "Lumière",
+          "total": 23,
+          "firstPage": 23,
+          "firstPageMs": {
+            "n": 30,
+            "median": 0.62,
+            "p95": 1.1,
+            "max": 1.14
+          },
+          "countMs": {
+            "n": 15,
+            "median": 0.19,
+            "p95": 0.24,
+            "max": 0.24
+          }
+        }
+      ],
+      "quickCheckMs": {
+        "n": 3,
+        "median": 94.97,
+        "p95": 118.71,
+        "max": 118.71
+      }
+    },
+    "sha256Ms": {
+      "n": 3,
+      "median": 12.61,
+      "p95": 23.21,
+      "max": 23.21
+    },
+    "writes": [
+      {
+        "synchronous": "NORMAL",
+        "secureDelete": true,
+        "saveMs": {
+          "n": 100,
+          "median": 0.28,
+          "p95": 0.55,
+          "max": 0.67
+        },
+        "deleteMs": {
+          "n": 100,
+          "median": 0.08,
+          "p95": 0.25,
+          "max": 0.96
+        },
+        "deleteEverythingMs": 10.38,
+        "vacuumMs": 1.07,
+        "fileRows": 10000
+      },
+      {
+        "synchronous": "FULL",
+        "secureDelete": true,
+        "saveMs": {
+          "n": 100,
+          "median": 0.5,
+          "p95": 0.78,
+          "max": 1.04
+        },
+        "deleteMs": {
+          "n": 100,
+          "median": 0.53,
+          "p95": 0.63,
+          "max": 1
+        },
+        "deleteEverythingMs": 9.32,
+        "vacuumMs": 0.89,
+        "fileRows": 10000
+      },
+      {
+        "synchronous": "NORMAL",
+        "secureDelete": false,
+        "saveMs": {
+          "n": 100,
+          "median": 0.31,
+          "p95": 0.69,
+          "max": 0.83
+        },
+        "deleteMs": {
+          "n": 100,
+          "median": 0.13,
+          "p95": 0.25,
+          "max": 0.83
+        },
+        "deleteEverythingMs": 0.9,
+        "vacuumMs": 0.64,
+        "fileRows": 10000
+      },
+      {
+        "synchronous": "FULL",
+        "secureDelete": false,
+        "saveMs": {
+          "n": 100,
+          "median": 0.48,
+          "p95": 0.75,
+          "max": 1.37
+        },
+        "deleteMs": {
+          "n": 100,
+          "median": 0.46,
+          "p95": 0.51,
+          "max": 0.53
+        },
+        "deleteEverythingMs": 0.92,
+        "vacuumMs": 0.88,
+        "fileRows": 10000
+      }
+    ],
+    "totalMs": 3221
+  },
+  "memoryPssKbAfterBenchmark": 169278,
+  "clay": {
+    "full": {
+      "totalFrames": 917,
+      "jankyFrames": 2,
+      "jankyPercent": 0.22,
+      "p50Ms": 18,
+      "p90Ms": 22,
+      "p95Ms": 24,
+      "p99Ms": 26
+    },
+    "light": {
+      "totalFrames": 881,
+      "jankyFrames": 2,
+      "jankyPercent": 0.23,
+      "p50Ms": 9,
+      "p90Ms": 11,
+      "p95Ms": 12,
+      "p99Ms": 14
+    },
+    "flat": {
+      "totalFrames": 150,
+      "jankyFrames": 3,
+      "jankyPercent": 2,
+      "p50Ms": 7,
+      "p90Ms": 9,
+      "p95Ms": 11,
+      "p99Ms": 150
+    }
+  },
+  "uninstalled": false
+}

@@ -92,3 +92,56 @@ export function surfaceStyle(
           };
   }
 }
+
+/**
+ * Shadow tiers for clay surfaces (blueprint Section 7, D-5). Full draws all four layers,
+ * Light only the outer ones (no inset layers, so it also draws on API 28), Flat none.
+ * The Baked tier (a nine-patch image) is not built: it is needed only if D-5 shows that live
+ * shadows cost too much on the low-end phone.
+ */
+export type ShadowTier = 'full' | 'light' | 'flat';
+
+export const SHADOW_TIERS: readonly ShadowTier[] = ['full', 'light', 'flat'];
+
+export function parseShadowTier(value: unknown): ShadowTier {
+  return SHADOW_TIERS.includes(value as ShadowTier) ? (value as ShadowTier) : 'full';
+}
+
+/** Splits a CSS box-shadow list into its layers, ignoring the commas inside rgba(). */
+export function splitShadowLayers(shadow: string): string[] {
+  const layers: string[] = [];
+  let depth = 0;
+  let current = '';
+  for (const ch of shadow) {
+    if (ch === '(') depth++;
+    if (ch === ')') depth--;
+    if (ch === ',' && depth === 0) {
+      layers.push(current.trim());
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  if (current.trim()) layers.push(current.trim());
+  return layers;
+}
+
+/** The outer (non-inset) layers of a box-shadow list. */
+export function outerShadowLayers(shadow: string): string {
+  return splitShadowLayers(shadow)
+    .filter((layer) => !/^inset\b/.test(layer))
+    .join(', ');
+}
+
+/** A clay surface drawn in one shadow tier, for the D-5 check and, after D-5, per surface. */
+export function clayTierStyle(
+  theme: ThemeColours,
+  tier: ShadowTier,
+  level: 'clay' | 'claySmall' = 'clay',
+  tint: TintName = 'lavender',
+): SurfaceStyle {
+  if (tier === 'flat') return surfaceStyle(theme, level, 'flat', tint);
+  const full = surfaceStyle(theme, level, 'shadow', tint);
+  if (tier === 'full' || full.boxShadow === undefined) return full;
+  return { ...full, boxShadow: outerShadowLayers(full.boxShadow) };
+}

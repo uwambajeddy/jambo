@@ -1,4 +1,10 @@
+import { Link } from 'expo-router';
+import { useEffect } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
+
+import type { PackInstallResult } from '../../src/core/packs/installPack.ts';
+import { DEV_TOOLS_ENABLED } from '../../src/services/appProfile.ts';
+import { markOnce } from '../../src/services/marks.ts';
 
 import { useServices } from '../../src/services/ServicesContext.tsx';
 import { AppText } from '../../src/ui/components/AppText.tsx';
@@ -10,11 +16,20 @@ import { LAYOUT, RADIUS } from '../../src/ui/theme/tokens.ts';
 
 const LABELS: Record<ThemePreference, string> = { system: 'System', light: 'Light', dark: 'Dark' };
 
+function packStatus(result: PackInstallResult): string {
+  if (result.status === 'failed') return `${result.id} failed: ${result.errors.join('; ')}`;
+  if (result.status === 'already-installed') return `${result.id} already installed`;
+  return `${result.id} ${result.repaired ? 'repaired and verified' : 'installed and verified'}`;
+}
+
 /** Home placeholder: the M2a foundations check screen. Home itself is M4 work. */
 export default function HomeScreen() {
   const { services, themePreference, setThemePreference } = useServices();
   const { colours, clay, surface } = useTheme();
-  const { pack } = services;
+  const { packs } = services;
+
+  // NFR-001 marker: Home is on screen and interactive (read by scripts/phone-check.ts).
+  useEffect(() => markOnce('home-ready'), []);
 
   return (
     <Screen title="Home">
@@ -50,16 +65,28 @@ export default function HomeScreen() {
       </Card>
 
       <Card>
-        <AppText variant="titleS">Content pack</AppText>
-        <AppText colour={pack.status === 'failed' ? 'error' : 'textSecondary'}>
-          {pack.status === 'failed'
-            ? `${pack.id} failed: ${pack.errors.join('; ')}`
-            : `${pack.id} ${pack.status === 'installed' ? 'installed and verified' : 'already installed'} (synthetic test fixture, not Scripture).`}
-        </AppText>
+        <AppText variant="titleS">Content packs</AppText>
+        {packs.map(({ result }) => (
+          <AppText key={result.id} colour={result.status === 'failed' ? 'error' : 'textSecondary'}>
+            {packStatus(result)}
+          </AppText>
+        ))}
         <AppText variant="caption" colour="textSecondary">
-          {`Build profile: ${services.profile}`}
+          {`Synthetic test fixtures, not Scripture. Build profile: ${services.profile}`}
         </AppText>
       </Card>
+
+      {DEV_TOOLS_ENABLED ? (
+        <Card>
+          <AppText variant="titleS">Developer checks</AppText>
+          <Link href="/dev/benchmark" accessibilityRole="link">
+            <AppText colour="accent">Benchmarks</AppText>
+          </Link>
+          <Link href={{ pathname: '/dev/clay', params: { tier: 'full' } }} accessibilityRole="link">
+            <AppText colour="accent">Clay shadow check</AppText>
+          </Link>
+        </Card>
+      ) : null}
     </Screen>
   );
 }

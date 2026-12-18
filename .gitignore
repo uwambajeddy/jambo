@@ -33,3 +33,6 @@ Thumbs.db
 spikes/phase4/downloads/
 spikes/phase4/vendor/
 spikes/phase4/android-probe/build/
+
+# Phone screenshots can show a status bar with personal notifications: kept local until reviewed.
+docs/device-results/screens/

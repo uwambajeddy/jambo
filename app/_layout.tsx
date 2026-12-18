@@ -5,12 +5,16 @@ import { StyleSheet, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { startApp, type AppServices } from '../src/services/bootstrap.ts';
+import { mark } from '../src/services/marks.ts';
 import { ServicesContext, type ServicesValue } from '../src/services/ServicesContext.tsx';
 import { AppText } from '../src/ui/components/AppText.tsx';
 import { parseThemePreference, type ThemePreference } from '../src/ui/theme/preference.ts';
 import { ThemeProvider, useTheme } from '../src/ui/theme/ThemeProvider.tsx';
 
 export { ErrorBoundary } from 'expo-router';
+
+// NFR-001 marker: the JavaScript bundle has started (read by scripts/phone-check.ts).
+mark('js-start');
 
 type Boot =
   | { state: 'starting' }
